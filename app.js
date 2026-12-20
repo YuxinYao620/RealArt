@@ -170,9 +170,7 @@ byId('real-grid').replaceChildren(...realScenes.map(([key,label]) => {
   video.controls = true;video.muted = true;video.defaultMuted = true;video.loop = true;video.playsInline = true;video.preload = 'metadata';
   video.setAttribute('aria-label', `${label}: indoor observation and animated articulated result`);
   const caption = document.createElement('p');
-  caption.textContent = ['01_refrigerator','07_folding_steps'].includes(key)
-    ? 'Indoor observation → articulated result · Manually adjusted joint axes'
-    : 'Indoor observation → articulated result';
+  caption.textContent = 'Indoor observation → articulated result';
   const player = {video,visible:false,userPaused:reduceSceneMotion,visibilityPause:false};
   realScenePlayers.push(player);
   video.addEventListener('pause', () => {

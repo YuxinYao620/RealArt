@@ -1394,12 +1394,12 @@
     {
       "asset": "realart-film.mp4",
       "source": "demo/video/out/realart-demo.mp4",
-      "sha256": "c94472346826a3a03eee920a784e0a8bf6c9b25b1f363a09a5d3ae0595693656"
+      "sha256": "956c378ca9d4e02f3d6454d2b698ee136b15dc2405af83c0c04550e20d6a44a5"
     },
     {
       "asset": "realart-film.vtt",
       "source": "demo/video/out/captions.vtt",
-      "sha256": "af0c675c568777b097d58c423072dea5306e5d1c12cb89f46d3c27978a6731b5"
+      "sha256": "1a35a056e070e552a3038836283c7bdea4e4115a9da2fc951d5a042db3973d3f"
     },
     {
       "asset": "film-poster.png",
