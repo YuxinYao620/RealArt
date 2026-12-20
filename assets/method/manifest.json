@@ -1,0 +1,83 @@
+{
+  "seed": 0,
+  "objects": [
+    {
+      "object": "Blender008",
+      "model": "fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k",
+      "voxels": "Blender008.json",
+      "voxel_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Blender008.json.gz.txt#ours",
+      "voxel_source_sha256": "1aeee1eb4fa098d71ea40a063957f7e3d17755bc1978c6e260541c38e72c0316",
+      "textured_mesh": "Blender008_texture_low.glb",
+      "mesh_source": "paper_fig/teaser_ftrot_v1/posed_glb/Blender008/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k_tex__low.glb",
+      "mesh_source_sha256": "cf857a80323e7b4418d329546c676c2bcba59d58ebd47f713144177589afb57a",
+      "motion": "viewer-core pose() with the saved joints and parent chain",
+      "mesh_rest_adapter": "inverse of pose(0), because the source mesh already has its low endpoint baked into its vertices",
+      "camera_metadata": "Blender008_camera.json"
+    },
+    {
+      "object": "Blender015",
+      "model": "fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k",
+      "voxels": "Blender015.json",
+      "voxel_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Blender015.json.gz.txt#ours",
+      "voxel_source_sha256": "3a9389c80a23bb67f2d80a11a118f15140fd349439cf3a9bc019d5d94501beff",
+      "textured_mesh": "Blender015_texture_low.glb",
+      "mesh_source": "paper_fig/teaser_ftrot_v1/posed_glb/Blender015/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k_tex__low.glb",
+      "mesh_source_sha256": "ddae23cd74ba631dace286ea0989aa9b5daf8025bef44c65caeb3ef5d193fe6a",
+      "motion": "viewer-core pose() with the saved joints and parent chain",
+      "mesh_rest_adapter": "inverse of pose(0), because the source mesh already has its low endpoint baked into its vertices",
+      "camera_metadata": "Blender015_camera.json"
+    },
+    {
+      "object": "Dishwasher051",
+      "model": "fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k",
+      "voxels": "Dishwasher051.json",
+      "voxel_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Dishwasher051.json.gz.txt#ours",
+      "voxel_source_sha256": "922675a582c5c0aff620d8c6d743699030e4ca781e640aa2f34ea57201a12063",
+      "textured_mesh": "Dishwasher051_texture_low.glb",
+      "mesh_source": "paper_fig/teaser_ftrot_v1/posed_glb/Dishwasher051/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k_tex__low.glb",
+      "mesh_source_sha256": "dc631c8cff62ea19e4f87401f2d0fc1345dc6bb6ab60d86a1e6aa4689ac5204f",
+      "motion": "viewer-core pose() with the saved joints and parent chain",
+      "mesh_rest_adapter": "inverse of pose(0), because the source mesh already has its low endpoint baked into its vertices",
+      "camera_metadata": "Dishwasher051_camera.json"
+    },
+    {
+      "object": "Microwave035",
+      "model": "fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k",
+      "voxels": "Microwave035.json",
+      "voxel_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Microwave035.json.gz.txt#ours",
+      "voxel_source_sha256": "87624e62e3d58025f92df1cdd6b3ed90bb9da4d204b886331fd53746a5a19939",
+      "textured_mesh": "Microwave035_texture_low.glb",
+      "mesh_source": "paper_fig/teaser_ftrot_v1/posed_glb/Microwave035/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k_tex__low.glb",
+      "mesh_source_sha256": "f39edbe517cab17451478cc3be6293ad9e2fbca72cd98fbd0fa2f155b0ae3168",
+      "motion": "viewer-core pose() with the saved joints and parent chain",
+      "mesh_rest_adapter": "inverse of pose(0), because the source mesh already has its low endpoint baked into its vertices",
+      "camera_metadata": "Microwave035_camera.json"
+    },
+    {
+      "object": "Toaster002",
+      "model": "fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k",
+      "voxels": "Toaster002.json",
+      "voxel_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Toaster002.json.gz.txt#ours",
+      "voxel_source_sha256": "856a628eaa184f4b2c26833862d27ea0b9c5ae2d18ada4e2e2ea0c825cf49e31",
+      "textured_mesh": "Toaster002_texture_low.glb",
+      "mesh_source": "paper_fig/teaser_ftrot_v1/posed_glb/Toaster002/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k_tex__low.glb",
+      "mesh_source_sha256": "14a6caccd5a8728da85a80fbedfad8abe572b2b91ee4d8835897c35e5792a3c0",
+      "motion": "viewer-core pose() with the saved joints and parent chain",
+      "mesh_rest_adapter": "inverse of pose(0), because the source mesh already has its low endpoint baked into its vertices",
+      "camera_metadata": "Toaster002_camera.json"
+    },
+    {
+      "object": "StandMixer013",
+      "model": "fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k",
+      "voxels": "StandMixer013.json",
+      "voxel_source": "saved-results/artic/lw247/cc2rl_ftrot20k/StandMixer013.json.gz.txt#ours",
+      "voxel_source_sha256": "3a27768bad5b625f259b11871a1efae99738d65cb49667f65a63b62dd8c60600",
+      "textured_mesh": "StandMixer013_texture_low.glb",
+      "mesh_source": "paper_fig/teaser_ftrot_v1/posed_glb/StandMixer013/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k_tex__low.glb",
+      "mesh_source_sha256": "f414e1036e3891f4920073238de06f69bd42507101a776bd7ab49c8fa9977d33",
+      "motion": "viewer-core pose() with the saved joints and parent chain",
+      "mesh_rest_adapter": "inverse of pose(0), because the source mesh already has its low endpoint baked into its vertices",
+      "camera_metadata": "StandMixer013_camera.json"
+    }
+  ]
+}

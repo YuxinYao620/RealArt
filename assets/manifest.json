@@ -1,0 +1,1450 @@
+{
+  "seed": 0,
+  "note": "Saved results; no live inference or metric recomputation. All RGB input panels use clean source images without point overlays. Point clouds appear only in separate panels. Pipeline geometry uses documented ftrot20k assets; comparison results use paper cc2rlA; Method Overview articulation uses its own exact saved pipeline variant.",
+  "methods": {
+    "iphy_C": "instruct-particulate",
+    "pact": "pact",
+    "fp_ctrl8sft1500_simp095_tex_cc2rlA": "realart",
+    "gt": "ground-truth"
+  },
+  "assets": [
+    {
+      "asset": "comparison/Dishwasher036_pact_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__pact__low.png",
+      "sha256": "60ae141f0bc2d9a5f3bf8806ad1f5b84a33e2f3a194413fe87ce43ff09238a7d"
+    },
+    {
+      "asset": "comparison/Dishwasher036_pact_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__pact__high.png",
+      "sha256": "7e22b52b8514c09cddee653f404de2c6f80ed4ba1923c795a0fd72822c46e084"
+    },
+    {
+      "asset": "comparison/Microwave035_pact_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__pact__low.png",
+      "sha256": "e679cc5daa529ca9d5e7b2716afdae16b07cc024e92ae9eeb49dabf62b456f50"
+    },
+    {
+      "asset": "comparison/Microwave035_pact_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__pact__high.png",
+      "sha256": "6f1ebe05e9b737c75a4cc2a75d2de6df6787491bf61bfa0026185064f08e1a12"
+    },
+    {
+      "asset": "comparison/ToasterOven064_pact_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__pact__low.png",
+      "sha256": "bac85c7c4a7f27b6a4b059376f5e78221e2cf1e6c19f2c66aa849af025ea7b20"
+    },
+    {
+      "asset": "comparison/ToasterOven064_pact_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__pact__high.png",
+      "sha256": "2097dfa5b1ccf469f060d655f776540e9d9cb719212c9daa24d8ffbcca87c345"
+    },
+    {
+      "asset": "comparison/StandMixer013_pact_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__pact__low.png",
+      "sha256": "f46a09e59120a3399e207cb790c905b932d5a09b2f23418a8d5aa5e65a8ab49e"
+    },
+    {
+      "asset": "comparison/StandMixer013_pact_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__pact__high.png",
+      "sha256": "2144492925be6fbaa87e7e9439e95cbc9221db5a39b1fdaea06e3f16bf2133d2"
+    },
+    {
+      "asset": "pipeline/Dishwasher051_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher051/Dishwasher051__img.png",
+      "sha256": "81dbcef1394c76e4c20373d892bb986a0f14f52eed5f0aa2fcaefbd3e5076921",
+      "calibration": {
+        "source_size": [
+          512,
+          512
+        ],
+        "foreground_bounds": [
+          71,
+          60,
+          418,
+          503
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.456252821670429,
+        "offset": [
+          28,
+          -26
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Dishwasher051_points.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Dishwasher051_points.png",
+      "sha256": "2add676f5cc9c5b14da5ca12a3aaddc056e4a960df198bb209e5c35a9adaeb61",
+      "calibration": {
+        "source_size": [
+          493,
+          633
+        ],
+        "foreground_bounds": [
+          13,
+          13,
+          481,
+          621
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.0610526315789475,
+        "offset": [
+          122,
+          48
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Dishwasher051_vox.webp",
+      "source": "demo/site/assets/pipeline/rendered/Dishwasher051_neutral__low.png",
+      "sha256": "d7f817f4986b8b43f0f0de969d2133661832686ea1c50e0c1b190d42ce4c2beb",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          254,
+          136,
+          607,
+          598
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.3963636363636365,
+        "offset": [
+          -217,
+          -128
+        ]
+      },
+      "representation": "neutral occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Dishwasher051.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Dishwasher051_seg_rest.webp",
+      "source": "demo/site/assets/pipeline/rendered/Dishwasher051_seg_rest__low.png",
+      "sha256": "fd21ad751033ef90739f49bca6b4e298c751bd261b12359c543a923124e8b5c6",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          254,
+          136,
+          607,
+          598
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.3963636363636365,
+        "offset": [
+          -217,
+          -128
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      },
+      "representation": "part-colored occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Dishwasher051.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Dishwasher051_seg.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Dishwasher051_seg.png",
+      "sha256": "9551159db87e3cf0c030397880445a050759ec8cae9c711f0823cf5013f10778",
+      "calibration": {
+        "source_size": [
+          788,
+          643
+        ],
+        "foreground_bounds": [
+          21,
+          12,
+          775,
+          629
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.8555968169761273,
+        "offset": [
+          43,
+          110
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Dishwasher051_tex_low.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Dishwasher051_tex_low.png",
+      "sha256": "f56c096ab2424da3564e7e6891217908bc253f6d807e3bcee399d1042d2b88f4",
+      "calibration": {
+        "source_size": [
+          788,
+          643
+        ],
+        "foreground_bounds": [
+          191,
+          12,
+          775,
+          629
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.0455753646677473,
+        "offset": [
+          -121,
+          49
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Dishwasher051_tex_high.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Dishwasher051_tex_high.png",
+      "sha256": "fa56016a54b5fcd2563729c7152d499800908ac359b4c37104d54cc715a9550b",
+      "calibration": {
+        "source_size": [
+          788,
+          643
+        ],
+        "foreground_bounds": [
+          21,
+          12,
+          775,
+          629
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.8555968169761273,
+        "offset": [
+          43,
+          110
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Microwave035_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__img.png",
+      "sha256": "964ebe2eef7aeec78c1f11b2ace908a526d0f4adce6ee7a3400ee58425bf87f6",
+      "calibration": {
+        "source_size": [
+          512,
+          512
+        ],
+        "foreground_bounds": [
+          31,
+          127,
+          472,
+          441
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.4628571428571429,
+        "offset": [
+          16,
+          -31
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Microwave035_points.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Microwave035_points.png",
+      "sha256": "e74b66d86ae305b6f10860d781785fce015b5c281698266821f30262bde8083a",
+      "calibration": {
+        "source_size": [
+          513,
+          356
+        ],
+        "foreground_bounds": [
+          13,
+          12,
+          500,
+          344
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.324681724845996,
+        "offset": [
+          44,
+          148
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Microwave035_vox.webp",
+      "source": "demo/site/assets/pipeline/rendered/Microwave035_neutral__low.png",
+      "sha256": "e918363a4aa39623fdce4677e19cf0030a4bd02ed4d20f610a4ad903fa044a50",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          263,
+          233,
+          636,
+          489
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.729544235924933,
+        "offset": [
+          -393,
+          -240
+        ]
+      },
+      "representation": "neutral occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Microwave035.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Microwave035_seg_rest.webp",
+      "source": "demo/site/assets/pipeline/rendered/Microwave035_seg_rest__low.png",
+      "sha256": "78ee503b62ef6d234fe9f7d328429a3b1581bfdd0672e6cacf64c259a55a0362",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          263,
+          233,
+          636,
+          489
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.729544235924933,
+        "offset": [
+          -393,
+          -240
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      },
+      "representation": "part-colored occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Microwave035.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Microwave035_seg.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Microwave035_seg.png",
+      "sha256": "2e94d49ab6f34762e45a5fb2a2810f4495ae4223425744f85aab5d172aeb96eb",
+      "calibration": {
+        "source_size": [
+          690,
+          539
+        ],
+        "foreground_bounds": [
+          13,
+          108,
+          676,
+          526
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.9730316742081448,
+        "offset": [
+          49,
+          76
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Microwave035_tex_low.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Microwave035_tex_low.png",
+      "sha256": "e59ab4d69fc5d08f3b1f6611437124326d6c68c0bcc06fe0e24da70579178bd0",
+      "calibration": {
+        "source_size": [
+          690,
+          539
+        ],
+        "foreground_bounds": [
+          189,
+          19,
+          676,
+          503
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.324681724845996,
+        "offset": [
+          -189,
+          38
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Microwave035_tex_high.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Microwave035_tex_high.png",
+      "sha256": "716eaff63344d624c233caaef4015ee7cd489a5605f1edfc68c0eecc1cc638f9",
+      "calibration": {
+        "source_size": [
+          690,
+          539
+        ],
+        "foreground_bounds": [
+          13,
+          19,
+          676,
+          526
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.9730316742081448,
+        "offset": [
+          49,
+          119
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/StandMixer013_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__img.png",
+      "sha256": "e9e236aa8f74fb7e256f629efccc875de84b0a2daad82fcd08b66bf74bfdc29f",
+      "calibration": {
+        "source_size": [
+          512,
+          512
+        ],
+        "foreground_bounds": [
+          90,
+          61,
+          371,
+          492
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.4967981438515081,
+        "offset": [
+          39,
+          -30
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/StandMixer013_points.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/StandMixer013_points.png",
+      "sha256": "b51f96bdf9d2a179fd26098fb14748aa0d3b9ffefbc260fd2e763d435d778632",
+      "calibration": {
+        "source_size": [
+          453,
+          698
+        ],
+        "foreground_bounds": [
+          12,
+          12,
+          441,
+          685
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.9585735512630015,
+        "offset": [
+          167,
+          50
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/StandMixer013_vox.webp",
+      "source": "demo/site/assets/pipeline/rendered/StandMixer013_neutral__low.png",
+      "sha256": "0908e25b637857ee9a59407b76e295e893042dd756d6dce994f9c23ecd56fc56",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          179,
+          208,
+          514,
+          725
+        ],
+        "canvas": 768,
+        "fraction": 0.7623963133640553,
+        "scale": 1.1325345622119816,
+        "offset": [
+          -8,
+          -144
+        ]
+      },
+      "representation": "neutral occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/StandMixer013.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/StandMixer013_seg_rest.webp",
+      "source": "demo/site/assets/pipeline/rendered/StandMixer013_seg_rest__low.png",
+      "sha256": "802fccf9e3a0b7a78a2d62e01ba6635ed83f474ebe301e2d01381d8eb10f7166",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          179,
+          208,
+          514,
+          725
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.2478143133462283,
+        "offset": [
+          -48,
+          -198
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      },
+      "representation": "part-colored occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/StandMixer013.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/StandMixer013_seg.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/StandMixer013_seg.png",
+      "sha256": "532ef988235f37f9c9e9c53705894949a4ec64de96de7c1c23f25ffe2d5067e8",
+      "calibration": {
+        "source_size": [
+          790,
+          908
+        ],
+        "foreground_bounds": [
+          13,
+          25,
+          772,
+          885
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.750139534883721,
+        "offset": [
+          90,
+          43
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/StandMixer013_tex_low.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/StandMixer013_tex_low.png",
+      "sha256": "ab2b44453a7494b267964e1a3fecbf349b498da145106adc0320af5cd4c0c893",
+      "calibration": {
+        "source_size": [
+          790,
+          908
+        ],
+        "foreground_bounds": [
+          13,
+          198,
+          760,
+          884
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.8636144578313253,
+        "offset": [
+          50,
+          -83
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/StandMixer013_tex_high.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/StandMixer013_tex_high.png",
+      "sha256": "d0265c3a814ee08fecfdb992c81a337fb2cb6c3a79e82786c5a56f63c5c6c30a",
+      "calibration": {
+        "source_size": [
+          790,
+          908
+        ],
+        "foreground_bounds": [
+          13,
+          14,
+          771,
+          885
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.7406659012629162,
+        "offset": [
+          94,
+          51
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Blender008_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Blender008/Blender008__img.png",
+      "sha256": "ff29b367975527ded04ecfe927fe1c4eb2a3fc945d9c6ddb77ed87849e0fe742",
+      "calibration": {
+        "source_size": [
+          512,
+          512
+        ],
+        "foreground_bounds": [
+          155,
+          75,
+          355,
+          471
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.6290909090909091,
+        "offset": [
+          -31,
+          -61
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Blender008_points.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Blender008_points.png",
+      "sha256": "7bd71be43426e5365e795b3723368a3585db6955f36f150be43e286455138e16",
+      "calibration": {
+        "source_size": [
+          406,
+          775
+        ],
+        "foreground_bounds": [
+          12,
+          12,
+          394,
+          762
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.86016,
+        "offset": [
+          209,
+          51
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Blender008_vox.webp",
+      "source": "demo/site/assets/pipeline/rendered/Blender008_neutral__low.png",
+      "sha256": "46d2d4700c6aaf701af58ba47f825b5e75f633c2037564ccd14b04d153feed54",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          230,
+          142,
+          535,
+          710
+        ],
+        "canvas": 768,
+        "fraction": 0.7044961240310077,
+        "scale": 0.9525581395348838,
+        "offset": [
+          20,
+          -22
+        ]
+      },
+      "representation": "neutral occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Blender008.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Blender008_seg_rest.webp",
+      "source": "demo/site/assets/pipeline/rendered/Blender008_seg_rest__low.png",
+      "sha256": "1b8fab085f1182b44544a5143776eb6bcb03626edea33c5c2a5b17d8a4590f63",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          230,
+          142,
+          535,
+          710
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.1357746478873239,
+        "offset": [
+          -50,
+          -100
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      },
+      "representation": "part-colored occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Blender008.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Blender008_seg.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Blender008_seg.png",
+      "sha256": "a0ad62da5bfd428db5ca0d4b541d1540443a0f4c6fa1b419ca940201c43b56a5",
+      "calibration": {
+        "source_size": [
+          514,
+          961
+        ],
+        "foreground_bounds": [
+          15,
+          30,
+          501,
+          943
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.7065936473165388,
+        "offset": [
+          202,
+          40
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Blender008_tex_low.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Blender008_tex_low.png",
+      "sha256": "017f07f3443d41ce1af7841a2f911e3ac1aa83f935abc9c8b5fcb9e6273358ea",
+      "calibration": {
+        "source_size": [
+          514,
+          961
+        ],
+        "foreground_bounds": [
+          15,
+          93,
+          501,
+          943
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.758964705882353,
+        "offset": [
+          188,
+          -9
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Blender008_tex_high.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Blender008_tex_high.png",
+      "sha256": "934e6e374eda45fff67709f4873a17a85420f69865e632c2b37d4de869122daa",
+      "calibration": {
+        "source_size": [
+          514,
+          961
+        ],
+        "foreground_bounds": [
+          15,
+          30,
+          501,
+          943
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.7065936473165388,
+        "offset": [
+          202,
+          40
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Toaster002_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Toaster002/Toaster002__img.png",
+      "sha256": "d8563beeabf2f2e5508d63bac941f4667bd3af0683edb70f6b37fb6a3cc9a7da",
+      "calibration": {
+        "source_size": [
+          512,
+          512
+        ],
+        "foreground_bounds": [
+          84,
+          114,
+          407,
+          451
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.9143026706231454,
+        "offset": [
+          -86,
+          -157
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Toaster002_points.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Toaster002_points.png",
+      "sha256": "9decb7f931571d123930f596a4311839832f728049bc187170480bc85f2ba9a8",
+      "calibration": {
+        "source_size": [
+          685,
+          715
+        ],
+        "foreground_bounds": [
+          12,
+          12,
+          673,
+          703
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.9336034732272069,
+        "offset": [
+          64,
+          50
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Toaster002_vox.webp",
+      "source": "demo/site/assets/pipeline/rendered/Toaster002_neutral__low.png",
+      "sha256": "be1dedf0d857e0082fca9b0589b655ae6a8f5bd51bbef92779024ec81af63615",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          105,
+          163,
+          623,
+          692
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.2195085066162572,
+        "offset": [
+          -60,
+          -137
+        ]
+      },
+      "representation": "neutral occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Toaster002.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Toaster002_seg_rest.webp",
+      "source": "demo/site/assets/pipeline/rendered/Toaster002_seg_rest__low.png",
+      "sha256": "7262fcd4903adb00cce5bbffb3f1cf3059e557b29c7bf8d02fa92c76e5c6e152",
+      "calibration": {
+        "source_size": [
+          768,
+          768
+        ],
+        "foreground_bounds": [
+          105,
+          163,
+          623,
+          692
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 1.2195085066162572,
+        "offset": [
+          -60,
+          -137
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      },
+      "representation": "part-colored occupancy",
+      "voxel_centers": "(index + 0.5) / 64 - 0.5",
+      "pose": "unarticulated rest",
+      "packed_source": "saved-results/artic/lw247/cc2rl_ftrot20k/Toaster002.json.gz.txt#ours",
+      "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+      "GPU": true,
+      "seed": 0
+    },
+    {
+      "asset": "pipeline/Toaster002_seg.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Toaster002_seg.png",
+      "sha256": "454af9011cc69bcde4fd386ad20fafaed8e54cc143770a66788f316240ee68a9",
+      "calibration": {
+        "source_size": [
+          717,
+          818
+        ],
+        "foreground_bounds": [
+          44,
+          12,
+          697,
+          799
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.819720457433291,
+        "offset": [
+          80,
+          52
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Toaster002_tex_low.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Toaster002_tex_low.png",
+      "sha256": "b318392f35ecadb764e9f761407337b19d00693e40f7103cba20eceac43a306f",
+      "calibration": {
+        "source_size": [
+          717,
+          818
+        ],
+        "foreground_bounds": [
+          44,
+          12,
+          697,
+          783
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.8367315175097276,
+        "offset": [
+          74,
+          51
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "pipeline/Toaster002_tex_high.webp",
+      "source": "paper_fig/teaser3_lightwheel/assets/Toaster002_tex_high.png",
+      "sha256": "e3a03f4e2bd6ea0a018a33e2b722e8a694f47f23edf2eb991c28bbb38461272e",
+      "calibration": {
+        "source_size": [
+          717,
+          818
+        ],
+        "foreground_bounds": [
+          44,
+          12,
+          697,
+          799
+        ],
+        "canvas": 768,
+        "fraction": 0.84,
+        "scale": 0.819720457433291,
+        "offset": [
+          80,
+          52
+        ],
+        "glyph_mask": "red(>245,<75,<70), cyan(<55,>130,>190)"
+      }
+    },
+    {
+      "asset": "comparison/Dishwasher036_instruct-particulate_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__iphy_C__low.png",
+      "sha256": "19900e0396eef73177313cfbc24bb075a817059e1351234e19a4a01e224bcda4"
+    },
+    {
+      "asset": "comparison/Dishwasher036_instruct-particulate_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__iphy_C__high.png",
+      "sha256": "f8cdb4eb9cb8fa3199e9c1df361688105f8d4f1254f7f62e212c9804a1ae266e"
+    },
+    {
+      "asset": "comparison/Dishwasher036_realart_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__fp_ctrl8sft1500_simp095_tex_cc2rlA__low.png",
+      "sha256": "cea073e703906209bacff23df4a1715632416bed5a0780e4bfe6b18a9773ad67"
+    },
+    {
+      "asset": "comparison/Dishwasher036_realart_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__fp_ctrl8sft1500_simp095_tex_cc2rlA__high.png",
+      "sha256": "438db60862a5e6b6241412bb04692f6f9c7582df717dbe7c46fa062cf0279c29"
+    },
+    {
+      "asset": "comparison/Dishwasher036_ground-truth_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__gt__low.png",
+      "sha256": "c803dcaca8cfa9723eeded4906435f7546b46f3980c1a993406aab6fbd2bb9e0"
+    },
+    {
+      "asset": "comparison/Dishwasher036_ground-truth_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__gt__high.png",
+      "sha256": "4e654c2f8acb5cae9f66672c0e918e26cb595172ba7f7c8ea7b72bd8a124ad31"
+    },
+    {
+      "asset": "comparison/Dishwasher036_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__img.png",
+      "sha256": "0a607ac8970a0be0b5a9d1416c3b968062ac9b0bf2f9382c93c083d24ba61b6f"
+    },
+    {
+      "asset": "comparison/Microwave035_instruct-particulate_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__iphy_C__low.png",
+      "sha256": "06feeb9df77350de2e966ae186455bf77911dd3f68f1ec608b0279355af0eabe"
+    },
+    {
+      "asset": "comparison/Microwave035_instruct-particulate_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__iphy_C__high.png",
+      "sha256": "9c98af859331ad7ca82f38c628eba8fdbb5390d54f8cbf7f3b377af0e2217aa6"
+    },
+    {
+      "asset": "comparison/Microwave035_realart_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__fp_ctrl8sft1500_simp095_tex_cc2rlA__low.png",
+      "sha256": "8aa83fd52379ed605cd287143be9037d33f19fea17e1eb3c537f395fd7af6e53"
+    },
+    {
+      "asset": "comparison/Microwave035_realart_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__fp_ctrl8sft1500_simp095_tex_cc2rlA__high.png",
+      "sha256": "a042704a21b96f8a3b9ad564b2a32909dc3199242b0d2b8f4a1374bb46cae834"
+    },
+    {
+      "asset": "comparison/Microwave035_ground-truth_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__gt__low.png",
+      "sha256": "cdc60dac233f35125399fc84f8d58f858c337e936b7e69d2e35dc450a2fdf791"
+    },
+    {
+      "asset": "comparison/Microwave035_ground-truth_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__gt__high.png",
+      "sha256": "1fc6deed3e08671ff54161d67409b3fd1774e05eb24f8f0416ec64394e16f85f"
+    },
+    {
+      "asset": "comparison/Microwave035_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Microwave035/Microwave035__img.png",
+      "sha256": "964ebe2eef7aeec78c1f11b2ace908a526d0f4adce6ee7a3400ee58425bf87f6"
+    },
+    {
+      "asset": "comparison/ToasterOven064_instruct-particulate_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__iphy_C__low.png",
+      "sha256": "a72f59f3592ff25d051ce28c61adbe1f0b7399f761f81bb2b8db5684a68effa2"
+    },
+    {
+      "asset": "comparison/ToasterOven064_instruct-particulate_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__iphy_C__high.png",
+      "sha256": "a7093b0f85ca5af2c519c55f1e7e7c7d95252ae851c30f2e7cc9814b28cf0607"
+    },
+    {
+      "asset": "comparison/ToasterOven064_realart_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__fp_ctrl8sft1500_simp095_tex_cc2rlA__low.png",
+      "sha256": "38521421faa2e93025608cd91bca47de224d103c0289dcc7119be9460ae33d53"
+    },
+    {
+      "asset": "comparison/ToasterOven064_realart_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__fp_ctrl8sft1500_simp095_tex_cc2rlA__high.png",
+      "sha256": "840c093c6f1730ebd13bf67c36e0b879e3e9ad946f09d8dd47eab32a484f9c69"
+    },
+    {
+      "asset": "comparison/ToasterOven064_ground-truth_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__gt__low.png",
+      "sha256": "94172b194857cbe475784898c496abd54b2ea431efb894116ff64c967f5f592e"
+    },
+    {
+      "asset": "comparison/ToasterOven064_ground-truth_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__gt__high.png",
+      "sha256": "c9d28cbee7cc24149a10b084bb3314be7a3045703f19dd69002b65b401802e98"
+    },
+    {
+      "asset": "comparison/ToasterOven064_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__img.png",
+      "sha256": "5811ec9f8d5aa7c6cda198ca4c673c923c5fccd533af10efdee04df516650bc3"
+    },
+    {
+      "asset": "comparison/StandMixer013_instruct-particulate_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__iphy_Astg__low.png",
+      "sha256": "6e7844f4850c97e275e79257af13405c3d76fba8aa8caf38dedffbdc718be8f1"
+    },
+    {
+      "asset": "comparison/StandMixer013_instruct-particulate_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__iphy_Astg__high.png",
+      "sha256": "06b5c5b21804959fac9b65bba9dbef1c109807fc9cbf9a7b443eb905a487669a"
+    },
+    {
+      "asset": "comparison/StandMixer013_realart_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__fp_ctrl8sft1500_simp095_tex_cc2rlA__low.png",
+      "sha256": "4b609aa85c4ce3710406c19ae26e8d76299e44b6dca5b8a959cc2826bef9449a"
+    },
+    {
+      "asset": "comparison/StandMixer013_realart_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__fp_ctrl8sft1500_simp095_tex_cc2rlA__high.png",
+      "sha256": "7ad1f8d09f5c6861994aa1222968ee53876a44d8fe6fca48602e66cbe677a346"
+    },
+    {
+      "asset": "comparison/StandMixer013_ground-truth_low.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__gt__low.png",
+      "sha256": "fe590b1492346586051fb32a37460215206485fa9980afa033c78ad3c77f893a"
+    },
+    {
+      "asset": "comparison/StandMixer013_ground-truth_high.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__gt__high.png",
+      "sha256": "4366f07d5e95b85c9682d0fa2e697706583252574efb31b1b9a7e2adfcc564c3"
+    },
+    {
+      "asset": "comparison/StandMixer013_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/StandMixer013/StandMixer013__img.png",
+      "sha256": "e9e236aa8f74fb7e256f629efccc875de84b0a2daad82fcd08b66bf74bfdc29f"
+    },
+    {
+      "asset": "teaser.png",
+      "source": "Manuscript Figure 1, figures/teaser.pdf",
+      "sha256": "822a2b6e7560c3791b493c716fbd30ebe00f7c5e4d554601188bcae4422e9de0"
+    },
+    {
+      "asset": "control/Dishwasher036_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/Dishwasher036/Dishwasher036__img.png",
+      "sha256": "0a607ac8970a0be0b5a9d1416c3b968062ac9b0bf2f9382c93c083d24ba61b6f",
+      "calibration": {
+        "source_size": [
+          512,
+          512
+        ],
+        "foreground_bounds": [
+          48,
+          62,
+          442,
+          512
+        ],
+        "canvas": 768,
+        "fraction": 0.5599763872491146,
+        "scale": 0.9556930342384888,
+        "offset": [
+          150,
+          110
+        ],
+        "body_reference": "whole clean RGB object",
+        "full_content_bounds": [
+          46,
+          60,
+          445,
+          512
+        ],
+        "full_content_after_transform": [
+          193.96187957497048,
+          167.34158205430933,
+          575.2834002361276,
+          599.3148335301063
+        ],
+        "shared_across_variants": true
+      }
+    },
+    {
+      "asset": "control/Dishwasher036_full.webp",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_v2/Dishwasher036__full__high.png",
+      "sha256": "7fdbed74d3b1383034251211d45f089683c1ae2ac76352e7135072eb567bd723",
+      "calibration": {
+        "source_size": [
+          749,
+          620
+        ],
+        "foreground_bounds": [
+          212,
+          8,
+          731,
+          608
+        ],
+        "canvas": 768,
+        "fraction": 0.5599763872491146,
+        "scale": 0.7167697756788667,
+        "offset": [
+          46,
+          163
+        ],
+        "body_reference": "blue base-link body",
+        "full_content_bounds": [
+          8,
+          8,
+          742,
+          613
+        ],
+        "full_content_after_transform": [
+          51.73415820543093,
+          168.73415820543093,
+          577.8431735537191,
+          602.3798724911453
+        ],
+        "shared_across_variants": true
+      }
+    },
+    {
+      "asset": "control/Dishwasher036_rmall.webp",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_v2/Dishwasher036__rmall__high.png",
+      "sha256": "f01278e66b4f8c2f55a2c46a05e148f76b87edcbdd8c57c9012bba8d896c0e3b",
+      "calibration": {
+        "source_size": [
+          692,
+          582
+        ],
+        "foreground_bounds": [
+          176,
+          8,
+          685,
+          535
+        ],
+        "canvas": 768,
+        "fraction": 0.5599763872491146,
+        "scale": 0.8160566706021253,
+        "offset": [
+          33,
+          162
+        ],
+        "body_reference": "blue base-link body",
+        "full_content_bounds": [
+          7,
+          8,
+          685,
+          576
+        ],
+        "full_content_after_transform": [
+          38.712396694214874,
+          168.528453364817,
+          591.9988193624558,
+          632.0486422668241
+        ],
+        "shared_across_variants": true
+      }
+    },
+    {
+      "asset": "control/Dishwasher036_full.svg",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_tree_v2/Dishwasher036__full.svg",
+      "sha256": "3433f0f41f6181dfdf38e4a6673b6474d48a15d245bb9f6d693a70f4d640284b"
+    },
+    {
+      "asset": "control/Dishwasher036_rmall.svg",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_tree_v2/Dishwasher036__rmall.svg",
+      "sha256": "833f310197c2d15612c0e5a3d5d5553fb6974e49d5e4dc2882c7fd5a35861128"
+    },
+    {
+      "asset": "control/ToasterOven064_input.webp",
+      "source": "paper_fig/qual_starred_all_v1/renders/ToasterOven064/ToasterOven064__img.png",
+      "sha256": "5811ec9f8d5aa7c6cda198ca4c673c923c5fccd533af10efdee04df516650bc3",
+      "calibration": {
+        "source_size": [
+          512,
+          512
+        ],
+        "foreground_bounds": [
+          9,
+          90,
+          489,
+          483
+        ],
+        "canvas": 768,
+        "fraction": 0.5502100840336135,
+        "scale": 0.8803361344537816,
+        "offset": [
+          165,
+          132
+        ],
+        "body_reference": "whole clean RGB object",
+        "full_content_bounds": [
+          7,
+          88,
+          491,
+          485
+        ],
+        "full_content_after_transform": [
+          171.16235294117647,
+          209.46957983193278,
+          597.2450420168068,
+          558.9630252100841
+        ],
+        "shared_across_variants": true
+      }
+    },
+    {
+      "asset": "control/ToasterOven064_full.webp",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_v2/ToasterOven064__full__high.png",
+      "sha256": "2950a43cadbe5d106c424cb60e884bf02c0702ecb1db46c89cde6b030214ec6a",
+      "calibration": {
+        "source_size": [
+          781,
+          505
+        ],
+        "foreground_bounds": [
+          192,
+          8,
+          774,
+          495
+        ],
+        "canvas": 768,
+        "fraction": 0.5502100840336135,
+        "scale": 0.7260504201680673,
+        "offset": [
+          33,
+          201
+        ],
+        "body_reference": "blue base-link body",
+        "full_content_bounds": [
+          7,
+          7,
+          774,
+          498
+        ],
+        "full_content_after_transform": [
+          38.082352941176474,
+          206.08235294117648,
+          594.9630252100841,
+          562.5731092436974
+        ],
+        "shared_across_variants": true
+      }
+    },
+    {
+      "asset": "control/ToasterOven064_swap_disc-finalA.webp",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_v2/ToasterOven064__swap_disc-finalA__high.png",
+      "sha256": "e68fc811f3f94c88d257a62a2824291164e9047b6ac7604ebde18617d94c8093",
+      "calibration": {
+        "source_size": [
+          790,
+          595
+        ],
+        "foreground_bounds": [
+          191,
+          70,
+          782,
+          558
+        ],
+        "canvas": 768,
+        "fraction": 0.5502100840336135,
+        "scale": 0.7149938147847972,
+        "offset": [
+          36,
+          159
+        ],
+        "body_reference": "blue base-link body",
+        "full_content_bounds": [
+          8,
+          7,
+          783,
+          589
+        ],
+        "full_content_after_transform": [
+          41.71995051827838,
+          164.00495670349358,
+          595.8401569764962,
+          580.1313569082456
+        ],
+        "shared_across_variants": true
+      }
+    },
+    {
+      "asset": "control/ToasterOven064_full.svg",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_tree_v2/ToasterOven064__full.svg",
+      "sha256": "3483c413878af44b8d11cda8e5710dbec2ebf76fe9b5e74587c2303311172db7"
+    },
+    {
+      "asset": "control/ToasterOven064_swap_disc-finalA.svg",
+      "source": "paper_fig/kinctl_figure_v1/figma_assets_tree_v2/ToasterOven064__swap_disc.svg",
+      "sha256": "aaaa53ca001ff04a5cbb26d5f7d75237398feb7e25fda875495c67f957cec4fa"
+    },
+    {
+      "asset": "figure-motion.mp4",
+      "source": "demo/video/out/figure-motion.mp4",
+      "sha256": "94af70ddca7e4bf61bbdfd39205ecdd723060bac330aa512162d497838e932b7"
+    },
+    {
+      "asset": "figure-poster.png",
+      "source": "demo/video/out/figure-poster.png",
+      "sha256": "437b9bc9da9d6d87634acd710695b6afa2a33a3c3de92b2f8fce558e11707eb6"
+    },
+    {
+      "asset": "realart-film.mp4",
+      "source": "demo/video/out/realart-demo.mp4",
+      "sha256": "c94472346826a3a03eee920a784e0a8bf6c9b25b1f363a09a5d3ae0595693656"
+    },
+    {
+      "asset": "realart-film.vtt",
+      "source": "demo/video/out/captions.vtt",
+      "sha256": "af0c675c568777b097d58c423072dea5306e5d1c12cb89f46d3c27978a6731b5"
+    },
+    {
+      "asset": "film-poster.png",
+      "source": "demo/video/out/intro.png",
+      "sha256": "bc8d84a6dc3f03e19f0745a19fe55075576641e7c6fc5787c46705d904523248"
+    },
+    {
+      "asset": "real/01_refrigerator.mp4",
+      "source": "demo/video/out/real/01_refrigerator.mp4",
+      "sha256": "be43e15469d9f9e0c07f3bb29566325d97eadf225666f06fca1fddb1adf1dccc"
+    },
+    {
+      "asset": "real/01_refrigerator-poster.png",
+      "source": "demo/video/out/real/01_refrigerator-poster.png",
+      "sha256": "dec9e9eabcf8e915f94a3a59125401933959daedeee7276e76256278b5fdb679"
+    },
+    {
+      "asset": "real/02_lidded_bin.mp4",
+      "source": "demo/video/out/real/02_lidded_bin.mp4",
+      "sha256": "ddf4a9ce9bccd3a801b28040ac0208edaa2df57b98c022eee5ceb7dfcfa6d5f6"
+    },
+    {
+      "asset": "real/02_lidded_bin-poster.png",
+      "source": "demo/video/out/real/02_lidded_bin-poster.png",
+      "sha256": "e936d43095fd0e11fbf6e21fca01cc30ecde7f7a77f2bf538aee6271bb94e09a"
+    },
+    {
+      "asset": "real/07_folding_steps.mp4",
+      "source": "demo/video/out/real/07_folding_steps.mp4",
+      "sha256": "dc17e5bafe8a10833abc0f4409f1a01af3b13cd69a733a276d86671e7792e727"
+    },
+    {
+      "asset": "real/07_folding_steps-poster.png",
+      "source": "demo/video/out/real/07_folding_steps-poster.png",
+      "sha256": "c9f9b052209bae1c4c94580cb6f23e5f8589c10a5739a73a7735dacb81bc188b"
+    },
+    {
+      "asset": "real/15_coffee_maker.mp4",
+      "source": "demo/video/out/real/15_coffee_maker.mp4",
+      "sha256": "96985549c1ac8afcd583f52f16dd8655bd8f8726ebbce0126d97268cb55a30c4"
+    },
+    {
+      "asset": "real/15_coffee_maker-poster.png",
+      "source": "demo/video/out/real/15_coffee_maker-poster.png",
+      "sha256": "e414001368da2b393fafd58b1eaea343d9f8233dd7dca62ff8b6b067850ddc45"
+    }
+  ]
+}

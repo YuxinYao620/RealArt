@@ -1,0 +1,37 @@
+{
+  "camera_type": "perspective",
+  "camera_world_column_major": [
+    0.8660254037844388,
+    0.5,
+    4.197360253978432e-18,
+    0.0,
+    -0.17101008730378944,
+    0.29619815981695297,
+    0.9396926094002237,
+    0.0,
+    0.46984630470011185,
+    -0.8137976714890816,
+    0.3420201746075791,
+    0.0,
+    0.9396926164627077,
+    -1.6275953054428103,
+    0.6840403079986572,
+    1.0
+  ],
+  "camera_aperture_mm": 36.0,
+  "camera_focal_length_mm": 50.0,
+  "horizontal_fov_degrees": 39.597752709049864,
+  "near": 0.01,
+  "far": 100,
+  "normalization_center": [
+    0.005612790584564209,
+    0.041690364480018616,
+    0.15484318137168884
+  ],
+  "normalization_scale": 0.7653758758290458,
+  "source_camera": "paper_fig/teaser_ftrot_v1/prep_union/StandMixer013/camera_params_0010.json",
+  "source_framing": "paper_fig/teaser_ftrot_v1/prep_union/StandMixer013/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__high.npz",
+  "source_camera_sha256": "5606f982a2c9203d4efe469ceddc41f20946e3859b1c79e2d0dd213877b50469",
+  "source_renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+  "presentation": "one fixed 2D crop over all saved live representations and articulation states"
+}

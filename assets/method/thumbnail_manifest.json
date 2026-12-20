@@ -1,0 +1,236 @@
+[
+  {
+    "object": "Blender008",
+    "asset": "Blender008_segmented_axes.png",
+    "source": "demo/.tools/method_paper_thumbnails/Blender008_segmented_axes__low.png",
+    "source_sha256": "451741fda0f32d8661dab04cdfdf765e8b6e33b77461da763d6fe56846e8ee1b",
+    "camera": "paper_fig/teaser_ftrot_v1/prep_union/Blender008/camera_params_0010.json",
+    "normalization": "paper_fig/teaser_ftrot_v1/prep_union/Blender008/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__high.npz",
+    "axis_source": "paper_fig/teaser_ftrot_v1/prep_union/Blender008/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__low.npz",
+    "calibration": {
+      "source_size": [
+        768,
+        768
+      ],
+      "foreground_bounds": [
+        230,
+        142,
+        535,
+        710
+      ],
+      "canvas": 768,
+      "fraction": 0.7044961240310077,
+      "scale": 0.9525581395348838,
+      "offset": [
+        20,
+        -22
+      ]
+    },
+    "neutral_calibration_shared": true,
+    "visible_content_bounds_after_transform": [
+      174.31441860465117,
+      15.149767441860469,
+      529.6186046511627,
+      661.9367441860466
+    ],
+    "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+    "seed": 0,
+    "device": "GPU",
+    "sha256": "51a8e648573e6ea16b4ff8c110dfa5b01093d7af49bb3c17bf4823ef20db8582"
+  },
+  {
+    "object": "Blender015",
+    "asset": "Blender015_segmented_axes.png",
+    "source": "demo/.tools/method_paper_thumbnails/Blender015_segmented_axes__low.png",
+    "source_sha256": "a4ed15831d9e68da53d52ccab980d5d013b603051476b3329c83ad47b650bbd4",
+    "camera": "paper_fig/teaser_ftrot_v1/prep_union/Blender015/camera_params_0010.json",
+    "normalization": "paper_fig/teaser_ftrot_v1/prep_union/Blender015/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__high.npz",
+    "axis_source": "paper_fig/teaser_ftrot_v1/prep_union/Blender015/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__low.npz",
+    "calibration": {
+      "source_size": [
+        768,
+        768
+      ],
+      "foreground_bounds": [
+        205,
+        110,
+        550,
+        683
+      ],
+      "canvas": 768,
+      "fraction": 0.7285827814569535,
+      "scale": 0.9765298013245032,
+      "offset": [
+        15,
+        -3
+      ]
+    },
+    "neutral_calibration_shared": true,
+    "visible_content_bounds_after_transform": [
+      15.0,
+      16.530596026490063,
+      589.1995231788079,
+      690.3361589403972
+    ],
+    "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+    "seed": 0,
+    "device": "GPU",
+    "sha256": "c9179089aee51803a5f816cd0d838ca4055a5a7fa07aae5355da02b0d634a5b3"
+  },
+  {
+    "object": "Dishwasher051",
+    "asset": "Dishwasher051_segmented_axes.png",
+    "source": "demo/.tools/method_paper_thumbnails/Dishwasher051_segmented_axes__low.png",
+    "source_sha256": "b679d9f7a68020e45770b7f50abae7eee6dff0ead88d426268178f8cd56bcc5b",
+    "camera": "paper_fig/teaser_ftrot_v1/prep_union/Dishwasher051/camera_params_0010.json",
+    "normalization": "paper_fig/teaser_ftrot_v1/prep_union/Dishwasher051/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__high.npz",
+    "axis_source": "paper_fig/teaser_ftrot_v1/prep_union/Dishwasher051/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__low.npz",
+    "calibration": {
+      "source_size": [
+        768,
+        768
+      ],
+      "foreground_bounds": [
+        254,
+        136,
+        607,
+        598
+      ],
+      "canvas": 768,
+      "fraction": 0.84,
+      "scale": 1.3963636363636365,
+      "offset": [
+        -217,
+        -128
+      ]
+    },
+    "neutral_calibration_shared": true,
+    "visible_content_bounds_after_transform": [
+      76.23636363636365,
+      60.50909090909093,
+      689.2400000000001,
+      708.4218181818183
+    ],
+    "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+    "seed": 0,
+    "device": "GPU",
+    "sha256": "a2d5bc11b6c62c6f0e7699c86173757a701ba1b37d645687af19da91a959d04c"
+  },
+  {
+    "object": "Microwave035",
+    "asset": "Microwave035_segmented_axes.png",
+    "source": "demo/.tools/method_paper_thumbnails/Microwave035_segmented_axes__low.png",
+    "source_sha256": "931e67b45736ca4980d93b3a086a602d4cab0b4730ea287eb43bc6633527d4e2",
+    "camera": "paper_fig/teaser_ftrot_v1/prep_union/Microwave035/camera_params_0010.json",
+    "normalization": "paper_fig/teaser_ftrot_v1/prep_union/Microwave035/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__high.npz",
+    "axis_source": "paper_fig/teaser_ftrot_v1/prep_union/Microwave035/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__low.npz",
+    "calibration": {
+      "source_size": [
+        768,
+        768
+      ],
+      "foreground_bounds": [
+        263,
+        233,
+        636,
+        489
+      ],
+      "canvas": 768,
+      "fraction": 0.84,
+      "scale": 1.729544235924933,
+      "offset": [
+        -393,
+        -240
+      ]
+    },
+    "neutral_calibration_shared": true,
+    "visible_content_bounds_after_transform": [
+      60.140589812332394,
+      43.64525469168899,
+      706.9901340482572,
+      681.8470777479893
+    ],
+    "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+    "seed": 0,
+    "device": "GPU",
+    "sha256": "dff70c29509a85dcf30627538439197c93b1362cfb3614a6a3996ebbfe3e20fc"
+  },
+  {
+    "object": "Toaster002",
+    "asset": "Toaster002_segmented_axes.png",
+    "source": "demo/.tools/method_paper_thumbnails/Toaster002_segmented_axes__low.png",
+    "source_sha256": "8a6b5ed9f6e064a698802cfe9db983c1052956a805e54fba59860bc25dea0665",
+    "camera": "paper_fig/teaser_ftrot_v1/prep_union/Toaster002/camera_params_0010.json",
+    "normalization": "paper_fig/teaser_ftrot_v1/prep_union/Toaster002/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__high.npz",
+    "axis_source": "paper_fig/teaser_ftrot_v1/prep_union/Toaster002/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__low.npz",
+    "calibration": {
+      "source_size": [
+        768,
+        768
+      ],
+      "foreground_bounds": [
+        105,
+        163,
+        623,
+        692
+      ],
+      "canvas": 768,
+      "fraction": 0.84,
+      "scale": 1.2195085066162572,
+      "offset": [
+        -60,
+        -137
+      ]
+    },
+    "neutral_calibration_shared": true,
+    "visible_content_bounds_after_transform": [
+      68.04839319470702,
+      17.87758034026467,
+      699.7537996219282,
+      744.704650283554
+    ],
+    "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+    "seed": 0,
+    "device": "GPU",
+    "sha256": "50ce4b178526382a8ce30cb4bd995381bbb594cbbc65a1a334c96e4826a569bd"
+  },
+  {
+    "object": "StandMixer013",
+    "asset": "StandMixer013_segmented_axes.png",
+    "source": "demo/.tools/method_paper_thumbnails/StandMixer013_segmented_axes__low.png",
+    "source_sha256": "c733e0914c3a4e295e3931102fa93831457cfeb2d7340cb83f488b4039d7dca2",
+    "camera": "paper_fig/teaser_ftrot_v1/prep_union/StandMixer013/camera_params_0010.json",
+    "normalization": "paper_fig/teaser_ftrot_v1/prep_union/StandMixer013/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__high.npz",
+    "axis_source": "paper_fig/teaser_ftrot_v1/prep_union/StandMixer013/fp_ctrl8sft1500_simp095_tex_cc2rl_ftrot20k__low.npz",
+    "calibration": {
+      "source_size": [
+        768,
+        768
+      ],
+      "foreground_bounds": [
+        179,
+        208,
+        514,
+        725
+      ],
+      "canvas": 768,
+      "fraction": 0.7623963133640553,
+      "scale": 1.1325345622119816,
+      "offset": [
+        -8,
+        -144
+      ]
+    },
+    "neutral_calibration_shared": true,
+    "visible_content_bounds_after_transform": [
+      117.71133640552995,
+      65.51889400921658,
+      753.0632258064516,
+      677.0875576036866
+    ],
+    "renderer": "paper_fig/scripts/render_pose_seg_blender.py",
+    "seed": 0,
+    "device": "GPU",
+    "sha256": "dc9f41d8f3fbfcb5f1934b105aefe995ebdd8a62b5e8830a053d00742f034f1e"
+  }
+]

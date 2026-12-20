@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00.200 --> 00:04.700
+RealArt builds movable objects from a photo and a partial point cloud.
+
+00:04.800 --> 00:08.950
+We also specify the parts and how they connect.
+
+00:09.200 --> 00:12.950
+The points tell us where the visible surfaces are.
+
+00:13.100 --> 00:16.900
+We first complete the shape as a grid of occupied voxels.
+
+00:17.100 --> 00:21.300
+We label each part and predict how it moves.
+
+00:21.500 --> 00:26.700
+Finally, we turn the labeled voxels into textured meshes that move at those joints.
+
+00:27.200 --> 00:30.400
+What happens if we change the list of parts?
+
+00:30.500 --> 00:33.900
+The dishwasher now has no racks.
+
+00:34.200 --> 00:40.650
+In this toaster oven, we replace a rack with a disc. Watch how the interior changes.
+
+00:41.250 --> 00:46.000
+We crop the fridge from the apartment photo and scan.
+
+00:46.200 --> 00:52.600
+RealArt reconstructs the refrigerator. For this example, we adjusted the door axes by hand.
+
+00:53.250 --> 00:58.000
+Now we crop the coffee machine from the same room.
+
+00:58.200 --> 01:04.700
+The scan only shows part of the machine. RealArt completes the body and predicts how the lid opens.

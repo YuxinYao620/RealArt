@@ -1,0 +1,11 @@
+.benchmark .benchmark-table-wrap {margin-top: 12px; max-width: 950px}
+.paper-scroll {overflow-x: auto; border-block: 1px solid #bcc5cd}
+.paper-scroll table {font-size: 12px; min-width: 915px; line-height: 1.35; white-space: nowrap}
+.paper-scroll :is(th,td) {padding: 2px 4px; text-align: center; color: #263340; font-weight: 400}
+.paper-scroll thead th {background: #f3f6f8; font-weight: 600}
+.paper-scroll :is(tbody th,th[rowspan]) {position: sticky; left: 0; background: white; text-align: left; border-right: 1px solid #dde3e8}
+.paper-scroll tbody tr:nth-last-child(-n+3) > * {background: #eff7ff}
+.paper-scroll tbody tr:last-child > * {background: #deefff}
+.paper-scroll strong {font-weight: 750}
+.table-key {font-size: 12px; margin: 8px 0 0; color: #505962; line-height: 1.5}
+.benchmark-intro a {color: #066baa}
