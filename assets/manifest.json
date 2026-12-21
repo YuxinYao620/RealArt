@@ -1394,12 +1394,12 @@
     {
       "asset": "realart-film.mp4",
       "source": "demo/video/out/realart-demo.mp4",
-      "sha256": "956c378ca9d4e02f3d6454d2b698ee136b15dc2405af83c0c04550e20d6a44a5"
+      "sha256": "5d0cadb03ac90754e3a66125267cc43ad3ec0f8889b7b6a52afea8731578ee21"
     },
     {
       "asset": "realart-film.vtt",
       "source": "demo/video/out/captions.vtt",
-      "sha256": "1a35a056e070e552a3038836283c7bdea4e4115a9da2fc951d5a042db3973d3f"
+      "sha256": "9288c72259104e0f1c7835dd0b11271abb4c4178ce10fd545905ae0296fac33f"
     },
     {
       "asset": "film-poster.png",
@@ -1409,7 +1409,7 @@
     {
       "asset": "real/01_refrigerator.mp4",
       "source": "demo/video/out/real/01_refrigerator.mp4",
-      "sha256": "be43e15469d9f9e0c07f3bb29566325d97eadf225666f06fca1fddb1adf1dccc"
+      "sha256": "dbe4c1c9f4b44c826b9ec26df21a4b1c99d38ce2f28fe694fd70d2592231b42b"
     },
     {
       "asset": "real/01_refrigerator-poster.png",
@@ -1419,7 +1419,7 @@
     {
       "asset": "real/02_lidded_bin.mp4",
       "source": "demo/video/out/real/02_lidded_bin.mp4",
-      "sha256": "ddf4a9ce9bccd3a801b28040ac0208edaa2df57b98c022eee5ceb7dfcfa6d5f6"
+      "sha256": "273adb272bb834c3690d0438be64ada029b747e4edf23f2cde7cb30a44a6419b"
     },
     {
       "asset": "real/02_lidded_bin-poster.png",
@@ -1429,17 +1429,17 @@
     {
       "asset": "real/07_folding_steps.mp4",
       "source": "demo/video/out/real/07_folding_steps.mp4",
-      "sha256": "dc17e5bafe8a10833abc0f4409f1a01af3b13cd69a733a276d86671e7792e727"
+      "sha256": "85166d0d87c608bd99d2f5d2957be52d6a381add1b0b90378b7201b5b1b11b6f"
     },
     {
       "asset": "real/07_folding_steps-poster.png",
       "source": "demo/video/out/real/07_folding_steps-poster.png",
-      "sha256": "c9f9b052209bae1c4c94580cb6f23e5f8589c10a5739a73a7735dacb81bc188b"
+      "sha256": "a61af1088eae4904854701131f0b9cc99a11eadfc9623d9e3a16736876234863"
     },
     {
       "asset": "real/15_coffee_maker.mp4",
       "source": "demo/video/out/real/15_coffee_maker.mp4",
-      "sha256": "96985549c1ac8afcd583f52f16dd8655bd8f8726ebbce0126d97268cb55a30c4"
+      "sha256": "7c19cf0d953e04b96793854497b0d39e8fc5c2a44ce85969c5d365b2c805bb16"
     },
     {
       "asset": "real/15_coffee_maker-poster.png",

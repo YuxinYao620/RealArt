@@ -4,9 +4,9 @@
   const selector = document.getElementById('gallery-selector');
   const info = document.getElementById('gallery-info');
   const collections = [
-    ['wild','Photos','The part hierarchy comes from Codex. The point cloud is estimated from the photo.'],
-    ['lwnp','Lightwheel','These examples use the supplied part hierarchy and estimate points without a ground-truth camera pose.'],
-    ['real','Real scenes','Objects captured in ADT, ScanNet, HOI4D and MultiScan.']
+    ['wild','Photos','All examples in this collection are in-the-wild photos. Codex supplies the part hierarchy. VGGT-Ω or Depth Anything 3 estimates the point cloud from each photo.'],
+    ['lwnp','Lightwheel','VGGT-Ω estimates each point cloud from a Lightwheel image without the ground-truth camera pose. The part hierarchy is supplied.'],
+    ['real','Real scenes','These examples use point clouds from the Aria Digital Twin and HOI4D datasets.']
   ];
   try {
     const response = await fetch('gallery/demo.json');

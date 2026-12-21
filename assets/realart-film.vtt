@@ -18,19 +18,22 @@ We label each part and predict how it moves.
 00:21.500 --> 00:26.700
 Finally, we turn the labeled voxels into textured meshes that move at those joints.
 
-00:27.200 --> 00:30.400
+00:27.200 --> 00:30.100
 What happens if we change the list of parts?
 
-00:30.500 --> 00:33.900
-The dishwasher now has no racks.
+00:30.200 --> 00:34.000
+In the dishwasher, we can remove all the internal racks.
 
-00:34.200 --> 00:40.650
+00:34.200 --> 00:39.650
 In this toaster oven, we replace a rack with a disc. Watch how the interior changes.
 
-00:41.250 --> 00:46.000
-We crop the fridge from the apartment photo and scan.
+00:39.750 --> 00:42.450
+We can also work in real-life scenarios.
 
-00:46.200 --> 00:52.600
+00:42.550 --> 00:47.650
+In the ADT dataset, we crop the fridge from the apartment photo and scan.
+
+00:47.750 --> 00:52.900
 RealArt reconstructs the refrigerator. As the doors open, we see the interior.
 
 00:53.250 --> 00:58.000

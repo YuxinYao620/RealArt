@@ -60,7 +60,11 @@ async function showPipelineStep(step) {
 }
 function updatePipeline() {
   byId('pipeline-grid').replaceChildren(...pipelineStages.map(([stage,label],index) => {
-    const card = document.createElement('div');card.className = 'pipeline-stage';
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'pipeline-stage';
+    card.setAttribute('aria-label', 'Show ' + label);
+    card.addEventListener('click', () => showPipelineStep(index));
     const badge = document.createElement('span');badge.className = 'micro';badge.textContent = String(index + 1).padStart(2,'0');
     const image = document.createElement('img');image.src = methodThumbnail(stage);image.alt = pipelineId + ': ' + label;image.loading = 'lazy';
     if (stage === 'segmented') image.onerror = () => {image.onerror = null;image.src = assetPath('pipeline/' + pipelineId + '_seg.webp');};
@@ -166,12 +170,28 @@ byId('real-grid').replaceChildren(...realScenes.map(([key,label]) => {
   const card = document.createElement('article');card.className = 'real-card';card.setAttribute('aria-label', label);
   const title = document.createElement('h3');title.textContent = label;
   const video = document.createElement('video');video.className = 'real-video';
-  video.src = assetPath(`real/${key}.mp4`);video.poster = assetPath(`real/${key}-poster.png`);
-  video.controls = true;video.muted = true;video.defaultMuted = true;video.loop = true;video.playsInline = true;video.preload = 'metadata';
+  video.src = assetPath(`real/${key}.mp4?v=orbit`);video.poster = assetPath(`real/${key}-poster.png`);
+  video.controls = false;video.muted = true;video.defaultMuted = true;video.loop = true;video.playsInline = true;video.preload = 'metadata';
   video.setAttribute('aria-label', `${label}: indoor observation and animated articulated result`);
   const caption = document.createElement('p');
   caption.textContent = 'Indoor observation → articulated result';
   const player = {video,visible:false,userPaused:reduceSceneMotion,visibilityPause:false};
+  video.tabIndex = 0;
+  video.setAttribute('role','button');
+  const updateLabel = () => video.setAttribute('aria-label', (video.paused ? 'Play ' : 'Pause ') + label + ' clip');
+  updateLabel();
+  video.addEventListener('play', updateLabel);
+  video.addEventListener('pause', updateLabel);
+  video.addEventListener('click', () => {
+    if (video.paused) video.play().catch(updateLabel);
+    else video.pause();
+  });
+  video.addEventListener('keydown', event => {
+    if (event.key === ' ' || event.key === 'Enter') {
+      event.preventDefault();
+      video.click();
+    }
+  });
   realScenePlayers.push(player);
   video.addEventListener('pause', () => {
     if (player.visibilityPause) {player.visibilityPause = false;return;}
